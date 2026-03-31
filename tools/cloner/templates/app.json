@@ -1,0 +1,7 @@
+{
+  "name": "{{APP_NAME}}",
+  "version": "1.0.0",
+  "description": "Cloned from {{SOURCE_URL}} on {{DATE}}",
+  "public": true,
+  "routes": []
+}

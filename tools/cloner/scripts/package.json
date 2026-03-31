@@ -1,0 +1,28 @@
+{
+  "name": "velwebclone-cloner",
+  "version": "2.0.0",
+  "description": "Website cloner — freeze any site into clean, editable Tailwind HTML",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "proxy": "node velbridge-proxy.js",
+    "test": "node -e \"console.log('No automated tests yet')\"",
+    "freeze": "bash freeze.sh",
+    "score": "node score-page.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "http-proxy-middleware": "^2.0.6",
+    "jsdom": "^29.0.1",
+    "playwright": "^1.40.0"
+  },
+  "keywords": [
+    "website-cloning",
+    "tailwind",
+    "dom-surgery",
+    "freeze",
+    "velwebclone"
+  ],
+  "author": "Vel",
+  "license": "MIT"
+}

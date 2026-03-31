@@ -1,0 +1,10 @@
+{
+  "checks": [
+    {
+      "type": "http_get",
+      "path": "/api/velwebclone/status/nonexistent",
+      "expect_status": 401,
+      "hint": "VelWebClone status endpoint should require auth. If 404, the app routes aren't registered — check vel build output."
+    }
+  ]
+}

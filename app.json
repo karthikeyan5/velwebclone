@@ -1,0 +1,17 @@
+{
+  "name": "velwebclone",
+  "version": "0.1.0",
+  "description": "Website cloner — freeze any site into clean, editable Tailwind HTML",
+  "public": true,
+  "routes": {},
+  "server": {
+    "package": "server"
+  },
+  "capabilities": {
+    "net": {},
+    "read": {},
+    "write": {},
+    "env": {},
+    "vel/pkg/agent": {}
+  }
+}

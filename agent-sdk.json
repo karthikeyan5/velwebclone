@@ -1,0 +1,9 @@
+{
+  "sdk": "openclaw",
+  "openclaw": {
+    "gatewayUrl": "{{env:OPENCLAW_GATEWAY_URL}}",
+    "hooksToken": "{{env:OPENCLAW_HOOKS_TOKEN}}",
+    "defaultModel": "anthropic/claude-opus-4-6",
+    "defaultTimeoutSeconds": 900
+  }
+}
